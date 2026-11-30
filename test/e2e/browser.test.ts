@@ -7,6 +7,11 @@ await setup({
   browser: true,
   env: { NUXT_APP_SECRET: 'test-only-app-secret-at-least-32-chars' },
 })
+
+it('requires a user session to list people', async () => {
+  expect((await fetch('/api/people')).status).toBe(401)
+})
+
 describe('page /homepage', () => {
   it('should render', async () => {
     // Report SSR failures before waiting for browser hydration.

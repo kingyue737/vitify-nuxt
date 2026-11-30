@@ -1,4 +1,6 @@
-export default eventHandler(async (event) => {
+import { defineHandler } from 'nuxt/server'
+
+export default defineHandler(async (event) => {
   await requireUserSession(event)
 
   // List todos for the current user
