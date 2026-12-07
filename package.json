@@ -1,7 +1,7 @@
 {
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.26.0",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev -o",
@@ -16,7 +16,7 @@
   "devDependencies": {
     "@iconify-json/mdi": "^1.2.3",
     "@nuxt/eslint": "^1.17.0",
-    "@nuxt/icon": "^2.6.3",
+    "@nuxt/icon": "^2.6.5",
     "@nuxt/test-utils": "^4.4.0",
     "@vue/test-utils": "^2.6.0",
     "eslint": "^10.16.0",
@@ -24,11 +24,11 @@
     "happy-dom": "^21.0.4",
     "nuxt": "^4.7.1",
     "nuxt-echarts": "^1.1.0",
-    "playwright-core": "^1.65.1",
-    "prettier": "^3.10.1",
-    "vite": "^8.4.0",
+    "playwright-core": "^1.65.2",
+    "prettier": "^3.10.2",
+    "vite": "^8.4.1",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.3.14",
+    "vue-tsc": "^3.4.0",
     "vuetify-nuxt-module": "^1.0.0-rc.7"
   },
   "dependencies": {
@@ -38,6 +38,6 @@
     "nitro": "^3.0.261103-rc",
     "nuxt-auth-utils": "^0.6.2",
     "pinia": "^4.1.0",
-    "vuetify": "^4.3.5"
+    "vuetify": "^4.3.6"
   }
 }
