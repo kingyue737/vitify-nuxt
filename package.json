@@ -1,7 +1,7 @@
 {
   "private": true,
   "type": "module",
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "build": "nuxt build",
     "dev": "nuxt dev -o",
@@ -17,27 +17,27 @@
     "@iconify-json/mdi": "^1.2.3",
     "@nuxt/eslint": "^1.17.0",
     "@nuxt/icon": "^2.6.5",
-    "@nuxt/test-utils": "^4.4.0",
+    "@nuxt/test-utils": "^4.5.0",
     "@vue/test-utils": "^2.6.0",
-    "eslint": "^10.16.0",
-    "h3": "^2.0.8",
+    "eslint": "^10.17.0",
+    "h3": "^2.1.1",
     "happy-dom": "^21.0.4",
     "nuxt": "^4.7.1",
     "nuxt-echarts": "^1.1.0",
-    "playwright-core": "^1.65.2",
+    "playwright-core": "^1.66.0",
     "prettier": "^3.10.2",
-    "vite": "^8.4.1",
+    "vite": "^8.4.2",
     "vitest": "^5.1.2",
-    "vue-tsc": "^3.4.0",
-    "vuetify-nuxt-module": "^1.0.0-rc.7"
+    "vue-tsc": "^3.4.1",
+    "vuetify-nuxt-module": "^1.0.0-rc.8"
   },
   "dependencies": {
     "@pinia/nuxt": "^1.0.3",
     "@vueuse/nuxt": "^15.1.0",
     "echarts": "^6.1.0",
     "nitro": "^3.0.261103-rc",
-    "nuxt-auth-utils": "^0.6.2",
+    "nuxt-auth-utils": "^0.6.4",
     "pinia": "^4.1.0",
-    "vuetify": "^4.3.6"
+    "vuetify": "^4.4.0"
   }
 }
